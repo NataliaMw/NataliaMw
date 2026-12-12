@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/rhythm.svg?d=2026-12-11" alt="A slowly turning spiral of coloured strands joined by thin bridges, drawn from the timing of Natalia's public commits over the last year" width="640">
+  <img src="assets/rhythm.svg?d=2026-12-12" alt="A slowly turning spiral of coloured strands joined by thin bridges, drawn from the timing of Natalia's public commits over the last year" width="640">
 </p>
 
 <p align="center"><sub>Drawn from the timing of my public commits over the last year, with <a href="https://github.com/NataliaMw/type-dna">TypeDNA</a>'s own mapping. Redrawn every Monday.</sub></p>
