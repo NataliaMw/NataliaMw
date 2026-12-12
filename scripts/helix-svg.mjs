@@ -1,12 +1,12 @@
 import { generateVisualConfig, normalize, profileToSeed, seededRandom } from "./typedna-core.mjs";
 
-export const WIDTH = 640;
+export const WIDTH = 520;
 export const HEIGHT = 380;
 const CX = WIDTH / 2;
 const CY = HEIGHT / 2;
 const MAX_RADIUS = 160;
 const STEPS = 240;
-const PARTICLE_STRETCH = 1.55;
+const PARTICLE_STRETCH = 1.2;
 
 const f = (n) => Math.round(n * 10) / 10;
 const hsl = (h, s, l) => `hsl(${Math.round(h)} ${Math.round(s)}% ${Math.round(l)}%)`;
