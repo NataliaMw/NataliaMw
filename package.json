@@ -1,0 +1,9 @@
+{
+  "name": "nataliamw-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
